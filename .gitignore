@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Storage and local data
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/vector_indexes/*
+!storage/vector_indexes/.gitkeep
+storage/checkpoints/
+*.db
+*.sqlite3
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.bak
+
+# Testing / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp

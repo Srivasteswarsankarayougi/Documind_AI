@@ -1,0 +1,1 @@
+"""DocuMind automated test suite."""
