@@ -185,12 +185,20 @@ See [documentation/TESTING.md](documentation/TESTING.md) for the test suite brea
 
 ## Screenshots and Demo
 
-Screenshots are not yet included in the repository. Planned captures (see [screenshots/README.md](screenshots/README.md)):
-- Dashboard (`screenshots/dashboard.png`)
-- Document Upload & Library (`screenshots/document_library.png`)
-- AI Document Chat (`screenshots/document_chat.png`)
-- Source Evidence Panel & PDF Page Viewer (`screenshots/source_evidence_panel.png`)
-- Multi-Document Comparison (`screenshots/document_comparison.png`)
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Document Upload & Library
+![Document Upload & Library](screenshots/document_library.png)
+
+### AI Document Chat
+![AI Document Chat](screenshots/document_chat.png)
+
+### Source Evidence Panel & PDF Page Viewer
+![Source Evidence Panel & PDF Page Viewer](screenshots/source_evidence_panel.png)
+
+### Multi-Document Comparison
+![Multi-Document Comparison](screenshots/document_comparison.png)
 
 
 ---
