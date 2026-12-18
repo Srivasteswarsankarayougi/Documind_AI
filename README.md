@@ -191,7 +191,7 @@ Screenshots are not yet included in the repository. Planned captures (see [scree
 - AI Document Chat (`screenshots/document_chat.png`)
 - Source Evidence Panel & PDF Page Viewer (`screenshots/source_evidence_panel.png`)
 - Multi-Document Comparison (`screenshots/document_comparison.png`)
-- RAG Evaluation Workspace (`screenshots/rag_evaluation.png`)
+
 
 ---
 
